@@ -24,49 +24,39 @@
             --light-bg: #f8f9fa;
             --card-shadow: 0 2px 10px rgba(0,0,0,0.1);
         }
-
         * {
             font-family: 'Tajawal', sans-serif;
         }
-
         body {
             background-color: var(--light-bg);
             padding-bottom: 70px;
             min-height: 100vh;
         }
-
         /* English Language Support */
         body[dir="ltr"] * {
             font-family: 'Inter', sans-serif;
         }
-
         body[dir="ltr"] .text-end {
             text-align: left !important;
         }
-
         body[dir="ltr"] .text-start {
             text-align: right !important;
         }
-
         body[dir="ltr"] .ms-auto {
             margin-left: 0 !important;
             margin-right: auto !important;
         }
-
         body[dir="ltr"] .me-auto {
             margin-right: 0 !important;
             margin-left: auto !important;
         }
-
         body[dir="ltr"] .dropdown-menu {
             text-align: left;
         }
-
         body[dir="ltr"] .dropdown-menu-end {
             right: auto;
             left: 0;
         }
-
         /* Header Styles */
         .main-header {
             background: linear-gradient(135deg, var(--primary-color), #5ba3f5);
@@ -76,22 +66,18 @@
             box-shadow: var(--card-shadow);
             margin-bottom: 20px;
         }
-
         .welcome-text {
             font-size: 1.5rem;
             font-weight: 500;
         }
-
         .settings-icon {
             font-size: 1.5rem;
             cursor: pointer;
             transition: transform 0.3s;
         }
-
         .settings-icon:hover {
             transform: rotate(30deg);
         }
-
         /* Card Styles */
         .custom-card {
             background: white;
@@ -102,12 +88,10 @@
             transition: transform 0.3s, box-shadow 0.3s;
             height: 100%;
         }
-
         .custom-card:hover {
             transform: translateY(-5px);
             box-shadow: 0 5px 20px rgba(0,0,0,0.15);
         }
-
         /* Stats Cards */
         .stat-card {
             text-align: center;
@@ -117,41 +101,39 @@
             margin-bottom: 15px;
             transition: transform 0.3s;
         }
-
         .stat-card:hover {
             transform: scale(1.02);
         }
-
         .stat-card.expenses {
             background: linear-gradient(135deg, var(--danger-color), #e85d75);
         }
-
-        .stat-card.debts {
+        .stat-card.debts-you-owe {
             background: linear-gradient(135deg, var(--warning-color), #f7b731);
         }
-
-        .stat-card.balance {
+        .stat-card.debts-owed-to-you {
             background: linear-gradient(135deg, var(--success-color), #2ecc71);
         }
-
+        .stat-card.balance {
+            background: linear-gradient(135deg, #8e44ad, #9b59b6);
+        }
+        .stat-card.budget-exceeded {
+            background: linear-gradient(135deg, #e74c3c, #c0392b);
+        }
         .stat-value {
             font-size: 2rem;
             font-weight: 700;
             margin: 10px 0;
         }
-
         .stat-label {
             font-size: 0.9rem;
             opacity: 0.9;
         }
-
         /* Chart Container */
         .chart-container {
             position: relative;
             height: 300px;
             margin: 20px 0;
         }
-
         /* Progress Bar */
         .progress-custom {
             height: 25px;
@@ -159,7 +141,6 @@
             background-color: #e9ecef;
             overflow: hidden;
         }
-
         .progress-bar-custom {
             background: linear-gradient(90deg, var(--primary-color), #5ba3f5);
             height: 100%;
@@ -172,7 +153,6 @@
             font-weight: 500;
             font-size: 0.9rem;
         }
-
         /* Alert Styles */
         .custom-alert {
             background: #fff3cd;
@@ -185,16 +165,13 @@
             gap: 10px;
             transition: all 0.3s;
         }
-
         .custom-alert:hover {
             transform: translateX(-5px);
         }
-
         .custom-alert i {
             color: var(--warning-color);
             font-size: 1.2rem;
         }
-
         /* Mobile Navigation */
         .mobile-nav {
             position: fixed;
@@ -207,7 +184,6 @@
             display: none;
             padding: 10px 0;
         }
-
         .mobile-nav-item {
             text-align: center;
             padding: 8px;
@@ -216,27 +192,22 @@
             border-radius: 10px;
             margin: 0 5px;
         }
-
         .mobile-nav-item:hover {
             background-color: var(--light-bg);
         }
-
         .mobile-nav-item.active {
             color: var(--primary-color);
             background-color: rgba(74, 144, 226, 0.1);
         }
-
         .mobile-nav-item i {
             font-size: 1.5rem;
             display: block;
             margin-bottom: 5px;
         }
-
         .mobile-nav-item span {
             font-size: 0.8rem;
             font-weight: 500;
         }
-
         /* Desktop Navigation */
         .desktop-nav {
             display: none;
@@ -246,7 +217,6 @@
             box-shadow: var(--card-shadow);
             margin-bottom: 20px;
         }
-
         /* Form Styles */
         .form-control, .form-select {
             border-radius: 10px;
@@ -255,12 +225,10 @@
             transition: all 0.3s;
             font-size: 1rem;
         }
-
         .form-control:focus, .form-select:focus {
             border-color: var(--primary-color);
             box-shadow: 0 0 0 0.2rem rgba(74, 144, 226, 0.25);
         }
-
         /* Button Styles */
         .btn-custom {
             border-radius: 10px;
@@ -269,18 +237,15 @@
             transition: all 0.3s;
             font-size: 1rem;
         }
-
         .btn-primary-custom {
             background: linear-gradient(135deg, var(--primary-color), #5ba3f5);
             border: none;
             color: white;
         }
-
         .btn-primary-custom:hover {
             transform: translateY(-2px);
             box-shadow: 0 5px 15px rgba(74, 144, 226, 0.3);
         }
-
         /* Voice Button */
         .voice-btn {
             position: absolute;
@@ -299,23 +264,19 @@
             cursor: pointer;
             transition: all 0.3s;
         }
-
         .voice-btn:hover {
             background: #3a7bc8;
             transform: translateY(-50%) scale(1.1);
         }
-
         .voice-btn.recording {
             background: var(--danger-color);
             animation: pulse 1s infinite;
         }
-
         @keyframes pulse {
             0% { transform: translateY(-50%) scale(1); }
             50% { transform: translateY(-50%) scale(1.1); }
             100% { transform: translateY(-50%) scale(1); }
         }
-
         /* Tab Styles */
         .custom-tabs {
             display: flex;
@@ -324,7 +285,6 @@
             border-bottom: 2px solid #e9ecef;
             overflow-x: auto;
         }
-
         .custom-tab {
             padding: 10px 20px;
             cursor: pointer;
@@ -333,12 +293,10 @@
             color: #6c757d;
             white-space: nowrap;
         }
-
         .custom-tab.active {
             color: var(--primary-color);
             border-bottom-color: var(--primary-color);
         }
-
         /* Debt Item */
         .debt-item {
             background: white;
@@ -349,19 +307,15 @@
             transition: all 0.3s;
             position: relative;
         }
-
         .debt-item:hover {
             transform: translateX(-5px);
         }
-
         .debt-item.you-owe {
             border-right: 4px solid var(--danger-color);
         }
-
         .debt-item.owed-to-you {
             border-right: 4px solid var(--success-color);
         }
-
         .debt-actions {
             position: absolute;
             top: 10px;
@@ -369,7 +323,6 @@
             display: flex;
             gap: 5px;
         }
-
         .debt-actions button {
             padding: 5px 10px;
             font-size: 0.8rem;
@@ -378,25 +331,48 @@
             cursor: pointer;
             transition: all 0.3s;
         }
-
         .btn-edit {
             background: var(--primary-color);
             color: white;
         }
-
         .btn-edit:hover {
             background: #3a7bc8;
         }
-
         .btn-delete {
             background: var(--danger-color);
             color: white;
         }
-
         .btn-delete:hover {
             background: #c0392b;
         }
-
+        /* Expense Item */
+        .expense-item {
+            background: white;
+            border-radius: 10px;
+            padding: 15px;
+            margin-bottom: 10px;
+            box-shadow: var(--card-shadow);
+            transition: all 0.3s;
+            position: relative;
+        }
+        .expense-item:hover {
+            transform: translateX(-5px);
+        }
+        .expense-actions {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            display: flex;
+            gap: 5px;
+        }
+        .expense-actions button {
+            padding: 5px 10px;
+            font-size: 0.8rem;
+            border-radius: 5px;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
         /* Goal Item */
         .goal-item {
             background: white;
@@ -407,11 +383,9 @@
             transition: all 0.3s;
             position: relative;
         }
-
         .goal-item:hover {
             transform: translateY(-3px);
         }
-
         .goal-actions {
             position: absolute;
             top: 10px;
@@ -419,7 +393,6 @@
             display: flex;
             gap: 5px;
         }
-
         .goal-actions button {
             padding: 5px 10px;
             font-size: 0.8rem;
@@ -428,7 +401,6 @@
             cursor: pointer;
             transition: all 0.3s;
         }
-
         /* Language Selector */
         .language-selector {
             display: flex;
@@ -439,7 +411,6 @@
             border-radius: 10px;
             margin-bottom: 20px;
         }
-
         .language-option {
             padding: 8px 16px;
             border: 2px solid transparent;
@@ -448,30 +419,25 @@
             transition: all 0.3s;
             font-weight: 500;
         }
-
         .language-option.active {
             border-color: var(--primary-color);
             background: rgba(74, 144, 226, 0.1);
             color: var(--primary-color);
         }
-
         .language-option:hover {
             background: #e9ecef;
         }
-
         /* Modal Styles */
         .modal-content {
             border-radius: 20px;
             border: none;
         }
-
         .modal-header {
             background: linear-gradient(135deg, var(--primary-color), #5ba3f5);
             color: white;
             border-radius: 20px 20px 0 0;
             border: none;
         }
-
         /* Responsive */
         @media (max-width: 768px) {
             .mobile-nav {
@@ -482,48 +448,38 @@
             .desktop-nav {
                 display: none;
             }
-
             .stat-value {
                 font-size: 1.5rem;
             }
-
             .welcome-text {
                 font-size: 1.2rem;
             }
-
             .custom-card {
                 padding: 15px;
             }
-
             .btn-custom {
                 padding: 10px 20px;
                 font-size: 0.9rem;
             }
-
             .form-control, .form-select {
                 font-size: 0.9rem;
                 padding: 10px;
             }
-
             .mobile-nav-item i {
                 font-size: 1.3rem;
             }
-
             .mobile-nav-item span {
                 font-size: 0.7rem;
             }
-
-            .debt-actions, .goal-actions {
+            .debt-actions, .goal-actions, .expense-actions {
                 top: 5px;
                 left: 5px;
             }
-
-            .debt-actions button, .goal-actions button {
+            .debt-actions button, .goal-actions button, .expense-actions button {
                 padding: 3px 8px;
                 font-size: 0.7rem;
             }
         }
-
         @media (min-width: 769px) {
             .mobile-nav {
                 display: none;
@@ -533,16 +489,13 @@
                 display: block;
             }
         }
-
         /* Hide all pages initially */
         .page {
             display: none;
         }
-
         .page.active {
             display: block;
         }
-
         /* Category Icons */
         .category-icon {
             font-size: 2rem;
@@ -552,35 +505,29 @@
             padding: 15px;
             border-radius: 10px;
         }
-
         .category-icon:hover {
             background-color: var(--light-bg);
             transform: scale(1.1);
         }
-
         .category-icon.selected {
             background-color: var(--primary-color);
             color: white;
         }
-
         /* Budget Setup Modal */
         .budget-setup-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
             gap: 15px;
         }
-
         .budget-item {
             background: var(--light-bg);
             padding: 15px;
             border-radius: 10px;
             transition: all 0.3s;
         }
-
         .budget-item:hover {
             background: #e9ecef;
         }
-
         /* Loading Animation */
         .loading {
             display: inline-block;
@@ -591,12 +538,10 @@
             border-radius: 50%;
             animation: spin 1s linear infinite;
         }
-
         @keyframes spin {
             0% { transform: rotate(0deg); }
             100% { transform: rotate(360deg); }
         }
-
         /* Toast Notification */
         .toast-container {
             position: fixed;
@@ -609,7 +554,6 @@
             justify-content: center;
             pointer-events: none;
         }
-
         .custom-toast {
             background: white;
             border-radius: 10px;
@@ -622,7 +566,6 @@
             pointer-events: all;
             animation: slideDown 0.3s ease-out;
         }
-
         @keyframes slideDown {
             from {
                 transform: translateY(-100%);
@@ -633,15 +576,12 @@
                 opacity: 1;
             }
         }
-
         .toast-success {
             border-right: 4px solid var(--success-color);
         }
-
         .toast-error {
             border-right: 4px solid var(--danger-color);
         }
-
         .toast-warning {
             border-right: 4px solid var(--warning-color);
         }
@@ -649,6 +589,9 @@
             margin-left: 80px;
         }
         .goal-actions{
+            margin-left: 80px;
+        }
+        .expense-actions{
             margin-left: 80px;
         }
     </style>
@@ -677,7 +620,6 @@
             </div>
         </div>
     </div>
-
     <!-- Budget Setup Modal -->
     <div class="modal fade" id="budgetSetupModal" tabindex="-1" data-bs-backdrop="static">
         <div class="modal-dialog modal-dialog-centered modal-lg">
@@ -698,7 +640,6 @@
             </div>
         </div>
     </div>
-
     <!-- Edit Debt Modal -->
     <div class="modal fade" id="editDebtModal" tabindex="-1">
         <div class="modal-dialog modal-dialog-centered">
@@ -737,7 +678,6 @@
             </div>
         </div>
     </div>
-
     <!-- Edit Goal Modal -->
     <div class="modal fade" id="editGoalModal" tabindex="-1">
         <div class="modal-dialog modal-dialog-centered">
@@ -772,7 +712,49 @@
             </div>
         </div>
     </div>
-
+    <!-- Edit Expense Modal -->
+    <div class="modal fade" id="editExpenseModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" data-i18n="editExpense">تعديل المصروف</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <input type="hidden" id="editExpenseId">
+                    <div class="mb-3">
+                        <label class="form-label" data-i18n="amount">المبلغ</label>
+                        <input type="number" class="form-control" id="editExpenseAmount" placeholder="0" min="0">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label" data-i18n="category">الفئة</label>
+                        <select class="form-select" id="editExpenseCategory">
+                            <option value="food" data-i18n="food">طعام</option>
+                            <option value="transport" data-i18n="transport">مواصلات</option>
+                            <option value="entertainment" data-i18n="entertainment">ترفيه</option>
+                            <option value="shopping" data-i18n="shopping">تسوق</option>
+                            <option value="health" data-i18n="health">صحة</option>
+                            <option value="education" data-i18n="education">تعليم</option>
+                            <option value="bills" data-i18n="bills">فواتير</option>
+                            <option value="other" data-i18n="other">أخرى</option>
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label" data-i18n="description">الوصف</label>
+                        <input type="text" class="form-control" id="editExpenseDescription" data-i18n-placeholder="enterDescription" placeholder="أدخل وصفاً">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label" data-i18n="date">التاريخ</label>
+                        <input type="date" class="form-control" id="editExpenseDate">
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal" data-i18n="cancel">إلغاء</button>
+                    <button type="button" class="btn btn-primary-custom" onclick="saveEditedExpense()" data-i18n="saveChanges">حفظ التغييرات</button>
+                </div>
+            </div>
+        </div>
+    </div>
     <!-- Desktop Navigation -->
     <div class="container mt-3">
         <div class="desktop-nav">
@@ -808,6 +790,12 @@
                     </div>
                 </div>
                 <div class="col">
+                    <div class="nav-item" onclick="showPage('expenses')">
+                        <i class="fas fa-receipt"></i>
+                        <div data-i18n="expenses">المصروفات</div>
+                    </div>
+                </div>
+                <div class="col">
                     <div class="nav-item" onclick="showPage('settings')">
                         <i class="fas fa-cog"></i>
                         <div data-i18n="settings">الإعدادات</div>
@@ -822,7 +810,6 @@
             </div>
         </div>
     </div>
-
     <!-- Dashboard Page -->
     <div id="dashboard" class="page active">
         <div class="main-header">
@@ -831,25 +818,31 @@
                 <i class="fas fa-cog settings-icon" onclick="showPage('settings')"></i>
             </div>
         </div>
-
         <div class="container">
             <!-- Quick Stats -->
             <div class="row">
-                <div class="col-md-4 col-12">
+                <div class="col-md-3 col-12">
                     <div class="stat-card expenses">
                         <i class="fas fa-money-bill-wave fa-2x"></i>
                         <div class="stat-value" id="totalExpenses">0</div>
                         <div class="stat-label" data-i18n="totalExpenses">إجمالي المصروفات هذا الشهر</div>
                     </div>
                 </div>
-                <div class="col-md-4 col-12">
-                    <div class="stat-card debts">
-                        <i class="fas fa-exchange-alt fa-2x"></i>
-                        <div class="stat-value" id="netDebts">0</div>
-                        <div class="stat-label" data-i18n="netDebts">صافي الديون (عليك/لك)</div>
+                <div class="col-md-3 col-12">
+                    <div class="stat-card debts-you-owe">
+                        <i class="fas fa-hand-holding-usd fa-2x"></i>
+                        <div class="stat-value" id="debtsYouOwe">0</div>
+                        <div class="stat-label" data-i18n="debtsYouOwe">الديون التي عليك</div>
                     </div>
                 </div>
-                <div class="col-md-4 col-12">
+                <div class="col-md-3 col-12">
+                    <div class="stat-card debts-owed-to-you">
+                        <i class="fas fa-money-check-alt fa-2x"></i>
+                        <div class="stat-value" id="debtsOwedToYou">0</div>
+                        <div class="stat-label" data-i18n="debtsOwedToYou">الديون التي لك</div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-12">
                     <div class="stat-card balance">
                         <i class="fas fa-wallet fa-2x"></i>
                         <div class="stat-value" id="remainingBudget">0</div>
@@ -857,7 +850,16 @@
                     </div>
                 </div>
             </div>
-
+            <!-- Budget Exceeded Card (hidden by default) -->
+            <div class="row" id="budgetExceededRow" style="display: none;">
+                <div class="col-12">
+                    <div class="stat-card budget-exceeded">
+                        <i class="fas fa-exclamation-triangle fa-2x"></i>
+                        <div class="stat-value" id="exceededAmount">0</div>
+                        <div class="stat-label" data-i18n="budgetExceeded">تجاوزت الميزانية الشهرية</div>
+                    </div>
+                </div>
+            </div>
             <!-- Charts Row -->
             <div class="row">
                 <div class="col-lg-6 col-12">
@@ -877,7 +879,6 @@
                     </div>
                 </div>
             </div>
-
             <!-- Alerts -->
             <div class="custom-card">
                 <h5 class="mb-3" data-i18n="alerts">التنبيهات</h5>
@@ -887,7 +888,6 @@
             </div>
         </div>
     </div>
-
     <!-- Add Expense/Debt Page -->
     <div id="add" class="page">
         <div class="main-header">
@@ -896,7 +896,6 @@
                 <i class="fas fa-arrow-left" onclick="showPage('dashboard')" style="cursor: pointer;"></i>
             </div>
         </div>
-
         <div class="container">
             <div class="custom-card">
                 <!-- Quick Input -->
@@ -909,7 +908,6 @@
                         </button>
                     </div>
                 </div>
-
                 <!-- Category Selection -->
                 <div class="mb-4">
                     <label class="form-label" data-i18n="category">الفئة</label>
@@ -923,7 +921,7 @@
                         <div class="col-3">
                             <div class="category-icon" data-category="transport" onclick="selectCategory('transport')">
                                 <i class="fas fa-car"></i>
-                                <div style="font-size:16px;" data-i18n="transport">مواصلات</div>
+                                <div style="font-size:14px;" data-i18n="transport">مواصلات</div>
                             </div>
                         </div>
                         <div class="col-3">
@@ -964,13 +962,11 @@
                         </div>
                     </div>
                 </div>
-
                 <!-- Description -->
                 <div class="mb-4">
                     <label class="form-label" data-i18n="description">وصف قصير</label>
                     <input type="text" class="form-control" id="expenseDescription" data-i18n-placeholder="enterDescription" placeholder="أدخل وصفاً للمصروف">
                 </div>
-
                 <!-- Type Selection -->
                 <div class="mb-4">
                     <label class="form-label" data-i18n="transactionType">نوع العملية</label>
@@ -980,7 +976,6 @@
                         <option value="debt-owed-to-you" data-i18n="debtOwedToYou">دين لك</option>
                     </select>
                 </div>
-
                 <!-- Debt Fields -->
                 <div id="debtFields" style="display: none;">
                     <div class="mb-3">
@@ -996,13 +991,11 @@
                         <input type="number" class="form-control" id="paidAmount" placeholder="0" min="0">
                     </div>
                 </div>
-
                 <!-- Date -->
                 <div class="mb-4">
                     <label class="form-label" data-i18n="date">التاريخ</label>
                     <input type="date" class="form-control" id="transactionDate">
                 </div>
-
                 <!-- Recurring -->
                 <div class="mb-4">
                     <div class="form-check">
@@ -1014,7 +1007,6 @@
                         <option value="monthly" data-i18n="monthly">شهري</option>
                     </select>
                 </div>
-
                 <!-- Save Button -->
                 <button class="btn btn-custom btn-primary-custom w-100" onclick="saveTransaction()">
                     <i class="fas fa-save"></i> <span data-i18n="saveTransaction">حفظ العملية</span>
@@ -1022,7 +1014,6 @@
             </div>
         </div>
     </div>
-
     <!-- Analysis Page -->
     <div id="analysis" class="page">
         <div class="main-header">
@@ -1031,7 +1022,6 @@
                 <i class="fas fa-arrow-left" onclick="showPage('dashboard')" style="cursor: pointer;"></i>
             </div>
         </div>
-
         <div class="container">
             <!-- Tabs -->
             <div class="custom-tabs">
@@ -1039,14 +1029,12 @@
                 <div class="custom-tab" onclick="switchAnalysisTab('weekly')" data-i18n="weeklyAnalysis">تحليل أسبوعي</div>
                 <div class="custom-tab" onclick="switchAnalysisTab('category')" data-i18n="categoryAnalysis">تحليل حسب الفئة</div>
             </div>
-
             <!-- Chart -->
             <div class="custom-card">
                 <div class="chart-container">
                     <canvas id="analysisChart"></canvas>
                 </div>
             </div>
-
             <!-- Detailed Table -->
             <div class="custom-card">
                 <h5 class="mb-3" data-i18n="expenseDetails">تفاصيل المصروفات</h5>
@@ -1067,7 +1055,6 @@
                     </table>
                 </div>
             </div>
-
             <!-- Smart Suggestions -->
             <div class="custom-card">
                 <h5 class="mb-3" data-i18n="smartSuggestions">اقتراحات ذكية</h5>
@@ -1077,7 +1064,6 @@
             </div>
         </div>
     </div>
-
     <!-- Debts Page -->
     <div id="debts" class="page">
         <div class="main-header">
@@ -1086,24 +1072,21 @@
                 <i class="fas fa-arrow-left" onclick="showPage('dashboard')" style="cursor: pointer;"></i>
             </div>
         </div>
-
         <div class="container">
             <!-- Debts You Owe -->
             <div class="custom-card">
-                <h5 class="mb-3 text-danger" data-i18n="debtsYouOwe">الديون عليك</h5>
+                <h5 class="mb-3 text-danger" data-i18n="debtsYouOwe">الديون التي عليك</h5>
                 <div id="debtsYouOweContainer">
                     <p class="text-muted text-center" data-i18n="noDebtsYouOwe">لا توجد ديون عليك</p>
                 </div>
             </div>
-
             <!-- Debts Owed to You -->
             <div class="custom-card">
-                <h5 class="mb-3 text-success" data-i18n="debtsOwedToYou">الديون لك</h5>
+                <h5 class="mb-3 text-success" data-i18n="debtsOwedToYou">الديون التي لك</h5>
                 <div id="debtsOwedToYouContainer">
                     <p class="text-muted text-center" data-i18n="noDebtsOwedToYou">لا توجد ديون لك</p>
                 </div>
             </div>
-
             <!-- Alerts -->
             <div class="custom-card">
                 <h5 class="mb-3" data-i18n="debtAlerts">تنبيهات الديون</h5>
@@ -1113,7 +1096,6 @@
             </div>
         </div>
     </div>
-
     <!-- Goals Page -->
     <div id="goals" class="page">
         <div class="main-header">
@@ -1124,7 +1106,6 @@
                 </button>
             </div>
         </div>
-
         <div class="container">
             <!-- Active Goals -->
             <div class="custom-card">
@@ -1133,7 +1114,6 @@
                     <p class="text-muted text-center" data-i18n="noActiveGoals">لا توجد أهداف نشطة</p>
                 </div>
             </div>
-
             <!-- Completed Goals -->
             <div class="custom-card">
                 <h5 class="mb-3" data-i18n="completedGoals">الأهداف المكتملة</h5>
@@ -1143,7 +1123,22 @@
             </div>
         </div>
     </div>
-
+    <!-- Expenses Page -->
+    <div id="expenses" class="page">
+        <div class="main-header">
+            <div class="d-flex justify-content-between align-items-center">
+                <h4 data-i18n="expenses">المصروفات</h4>
+                <i class="fas fa-arrow-left" onclick="showPage('dashboard')" style="cursor: pointer;"></i>
+            </div>
+        </div>
+        <div class="container">
+            <div class="custom-card">
+                <div id="expensesList">
+                    <p class="text-muted text-center" data-i18n="noExpenses">لا توجد مصروفات</p>
+                </div>
+            </div>
+        </div>
+    </div>
     <!-- Settings Page -->
     <div id="settings" class="page">
         <div class="main-header">
@@ -1152,7 +1147,6 @@
                 <i class="fas fa-arrow-left" onclick="showPage('dashboard')" style="cursor: pointer;"></i>
             </div>
         </div>
-
         <div class="container">
             <!-- Language Settings -->
             <div class="custom-card">
@@ -1167,7 +1161,6 @@
                     </div>
                 </div>
             </div>
-
             <!-- User Info -->
             <div class="custom-card">
                 <h5 class="mb-3" data-i18n="userInfo">معلومات المستخدم</h5>
@@ -1181,7 +1174,6 @@
                 </div>
                 <button class="btn btn-primary-custom" onclick="saveSettings()" data-i18n="saveChanges">حفظ التغييرات</button>
             </div>
-
             <!-- Monthly Budget -->
             <div class="custom-card">
                 <h5 class="mb-3" data-i18n="monthlyBudget">إعداد الميزانية الشهرية</h5>
@@ -1192,7 +1184,6 @@
                     <i class="fas fa-edit"></i> <span data-i18n="editBudget">تعديل الميزانية</span>
                 </button>
             </div>
-
             <!-- Notifications -->
             <div class="custom-card">
                 <h5 class="mb-3" data-i18n="notificationSettings">تخصيص الإشعارات</h5>
@@ -1209,7 +1200,6 @@
                     <label class="form-check-label" for="goalAlert" data-i18n="goalAlert">تنبيه بتقدم الأهداف</label>
                 </div>
             </div>
-
             <!-- Data Management -->
             <div class="custom-card">
                 <h5 class="mb-3" data-i18n="dataManagement">إدارة البيانات</h5>
@@ -1224,7 +1214,6 @@
             </div>
         </div>
     </div>
-
     <!-- Monthly Summary Page -->
     <div id="monthly-summary" class="page">
         <div class="main-header">
@@ -1233,14 +1222,12 @@
                 <i class="fas fa-arrow-left" onclick="showPage('dashboard')" style="cursor: pointer;"></i>
             </div>
         </div>
-
         <div class="container">
             <div id="monthlySummaryContent">
                 <!-- Monthly summary will be populated dynamically -->
             </div>
         </div>
     </div>
-
     <!-- New Goal Modal -->
     <div class="modal fade" id="newGoalModal" tabindex="-1">
         <div class="modal-dialog modal-dialog-centered">
@@ -1274,7 +1261,6 @@
             </div>
         </div>
     </div>
-
     <!-- Mobile Navigation -->
     <div class="mobile-nav">
         <div class="row m-0 g-0">
@@ -1298,17 +1284,20 @@
                 <i class="fas fa-bullseye"></i>
                 <span data-i18n="goals">الأهداف</span>
             </div>
+            <div class="col mobile-nav-item" onclick="showPage('expenses')">
+                <i class="fas fa-receipt"></i>
+                <span data-i18n="expenses">المصروفات</span>
+            </div>
             <!-- <div class="col mobile-nav-item" onclick="showPage('settings')">
                 <i class="fas fa-cog"></i>
                 <span data-i18n="settings">الإعدادات</span>
             </div> -->
-            <div class="col mobile-nav-item" onclick="showPage('monthly-summary')">
+            <!-- <div class="col mobile-nav-item" onclick="showPage('monthly-summary')">
                 <i class="fas fa-calendar-alt"></i>
                 <span data-i18n="summary">الملخص</span>
-            </div>
+            </div> -->
         </div>
     </div>
-
     <!-- Bootstrap JS -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
     <!-- Chart.js -->
@@ -1351,11 +1340,14 @@
                 analysis: "التحليل",
                 debts: "الديون",
                 goals: "الأهداف",
+                expenses: "المصروفات",
                 settings: "الإعدادات",
                 monthlySummary: "ملخص الشهر",
                 totalExpenses: "إجمالي المصروفات هذا الشهر",
-                netDebts: "صافي الديون (عليك/لك)",
+                debtsYouOwe: "الديون التي عليك",
+                debtsOwedToYou: "الديون التي لك",
                 remainingBudget: "الرصيد المتبقي من الميزانية",
+                budgetExceeded: "تجاوزت الميزانية الشهرية",
                 expenseDistribution: "توزيع المصروفات حسب الفئات",
                 goalsProgress: "تقدم الأهداف المالية",
                 noActiveGoals: "لا توجد أهداف نشطة",
@@ -1391,9 +1383,7 @@
                 smartSuggestions: "اقتراحات ذكية",
                 suggestionsWillAppear: "سيتم عرض الاقتراحات بعد جمع بيانات كافية",
                 debtsManagement: "الديون والمديونيات",
-                debtsYouOwe: "الديون عليك",
                 noDebtsYouOwe: "لا توجد ديون عليك",
-                debtsOwedToYou: "الديون لك",
                 noDebtsOwedToYou: "لا توجد ديون لك",
                 debtAlerts: "تنبيهات الديون",
                 noDebtAlerts: "لا توجد تنبيهات",
@@ -1432,11 +1422,14 @@
                 debtUpdated: "تم تحديث الدين بنجاح",
                 goalDeleted: "تم حذف الهدف بنجاح",
                 debtDeleted: "تم حذف الدين بنجاح",
+                expenseDeleted: "تم حذف المصروف بنجاح",
+                expenseUpdated: "تم تحديث المصروف بنجاح",
                 dataExported: "تم تصدير البيانات بنجاح",
                 areYouSure: "هل أنت متأكد؟",
                 deleteDataWarning: "سيتم مسح جميع البيانات ولا يمكن التراجع عن هذا الإجراء!",
                 deleteDebtWarning: "سيتم حذف هذا الدين ولا يمكن التراجع عن هذا الإجراء!",
                 deleteGoalWarning: "سيتم حذف هذا الهدف ولا يمكن التراجع عن هذا الإجراء!",
+                deleteExpenseWarning: "سيتم حذف هذا المصروف ولا يمكن التراجع عن هذا الإجراء!",
                 yesDelete: "نعم، احذف",
                 yesDeleteData: "نعم، امسح البيانات",
                 cancel: "إلغاء",
@@ -1486,10 +1479,9 @@
                 saturday: "السبت",
                 totalExpensesThisMonth: "إجمالي المصروفات",
                 expenseDetailsByCategory: "تفصيل المصروفات حسب الفئة",
-                category: "الفئة",
-                amount: "المبلغ",
-                percentage: "النسبة",
-                currency: "جنيه"
+                currency: "جنيه",
+                noExpenses: "لا توجد مصروفات",
+                editExpense: "تعديل المصروف"
             },
             en: {
                 welcome: "Welcome to Expense Manager",
@@ -1523,11 +1515,14 @@
                 analysis: "Analysis",
                 debts: "Debts",
                 goals: "Goals",
+                expenses: "Expenses",
                 settings: "Settings",
                 monthlySummary: "Monthly Summary",
                 totalExpenses: "Total Expenses This Month",
-                netDebts: "Net Debts (You Owe/Owed to You)",
+                debtsYouOwe: "Debts You Owe",
+                debtsOwedToYou: "Debts Owed to You",
                 remainingBudget: "Remaining Budget",
+                budgetExceeded: "Exceeded Monthly Budget",
                 expenseDistribution: "Expense Distribution by Categories",
                 goalsProgress: "Financial Goals Progress",
                 noActiveGoals: "No active goals",
@@ -1563,9 +1558,7 @@
                 smartSuggestions: "Smart Suggestions",
                 suggestionsWillAppear: "Suggestions will appear after collecting sufficient data",
                 debtsManagement: "Debts Management",
-                debtsYouOwe: "Debts You Owe",
                 noDebtsYouOwe: "No debts you owe",
-                debtsOwedToYou: "Debts Owed to You",
                 noDebtsOwedToYou: "No debts owed to you",
                 debtAlerts: "Debt Alerts",
                 noDebtAlerts: "No alerts",
@@ -1604,11 +1597,14 @@
                 debtUpdated: "Debt updated successfully",
                 goalDeleted: "Goal deleted successfully",
                 debtDeleted: "Debt deleted successfully",
+                expenseDeleted: "Expense deleted successfully",
+                expenseUpdated: "Expense updated successfully",
                 dataExported: "Data exported successfully",
                 areYouSure: "Are you sure?",
                 deleteDataWarning: "All data will be deleted and this action cannot be undone!",
                 deleteDebtWarning: "This debt will be deleted and this action cannot be undone!",
                 deleteGoalWarning: "This goal will be deleted and this action cannot be undone!",
+                deleteExpenseWarning: "This expense will be deleted and this action cannot be undone!",
                 yesDelete: "Yes, delete",
                 yesDeleteData: "Yes, delete data",
                 cancel: "Cancel",
@@ -1661,10 +1657,11 @@
                 category: "Category",
                 amount: "Amount",
                 percentage: "Percentage",
-                currency: "EGP"
+                currency: "EGP",
+                noExpenses: "No expenses",
+                editExpense: "Edit Expense"
             }
         };
-
         // Global variables
         let currentUser = null;
         let transactions = [];
@@ -1678,7 +1675,6 @@
         let pieChart = null;
         let analysisChart = null;
         let currentLanguage = 'ar';
-
         // Category names in both languages
         const categoryNames = {
             ar: {
@@ -1702,7 +1698,6 @@
                 'other': 'Other'
             }
         };
-
         // Initialize app
         document.addEventListener('DOMContentLoaded', function() {
             initializeApp();
@@ -1710,7 +1705,6 @@
             setDefaultDate();
             loadLanguage();
         });
-
         function initializeApp() {
             // Load data from localStorage
             currentUser = JSON.parse(localStorage.getItem('currentUser')) || null;
@@ -1723,10 +1717,8 @@
                 debtAlert: true,
                 goalAlert: true
             };
-
             // Load saved language
             currentLanguage = localStorage.getItem('language') || 'ar';
-
             // Check if first time user
             if (!currentUser) {
                 const modal = new bootstrap.Modal(document.getElementById('welcomeModal'));
@@ -1735,18 +1727,15 @@
                 updateWelcomeText();
                 loadSettings();
             }
-
             // Initialize charts
             initializeCharts();
             updateDashboard();
             updateAllPages();
         }
-
         function loadLanguage() {
             // Update HTML direction
             document.documentElement.dir = currentLanguage === 'ar' ? 'rtl' : 'ltr';
             document.documentElement.lang = currentLanguage;
-
             // Update all translatable elements
             document.querySelectorAll('[data-i18n]').forEach(element => {
                 const key = element.getAttribute('data-i18n');
@@ -1754,7 +1743,6 @@
                     element.textContent = translations[currentLanguage][key];
                 }
             });
-
             // Update placeholders
             document.querySelectorAll('[data-i18n-placeholder]').forEach(element => {
                 const key = element.getAttribute('data-i18n-placeholder');
@@ -1762,7 +1750,6 @@
                     element.placeholder = translations[currentLanguage][key];
                 }
             });
-
             // Update select options
             document.querySelectorAll('option[data-i18n]').forEach(option => {
                 const key = option.getAttribute('data-i18n');
@@ -1770,7 +1757,6 @@
                     option.textContent = translations[currentLanguage][key];
                 }
             });
-
             // Update language selector
             document.querySelectorAll('.language-option').forEach(option => {
                 option.classList.remove('active');
@@ -1778,7 +1764,6 @@
                     option.classList.add('active');
                 }
             });
-
             // Update category icons
             document.querySelectorAll('.category-icon div[data-i18n]').forEach(div => {
                 const key = div.getAttribute('data-i18n');
@@ -1786,7 +1771,6 @@
                     div.textContent = categoryNames[currentLanguage][key];
                 }
             });
-
             // Reinitialize charts with new language
             if (pieChart) {
                 updatePieChart();
@@ -1795,18 +1779,15 @@
                 updateAnalysisPage();
             }
         }
-
         function changeLanguage(lang) {
             currentLanguage = lang;
             localStorage.setItem('language', lang);
             loadLanguage();
             showToast(translations[lang].settingsSaved, 'success');
         }
-
         function saveUserInfo() {
             const userName = document.getElementById('userName').value.trim();
             const monthlySalary = document.getElementById('monthlySalary').value;
-
             if (!userName) {
                 Swal.fire({
                     icon: 'error',
@@ -1817,14 +1798,12 @@
                 });
                 return;
             }
-
             currentUser = {
                 name: userName,
                 monthlySalary: monthlySalary ? parseInt(monthlySalary) : 0,
                 email: 'user@example.com',
                 phone: '+20 XXX XXX XXXX'
             };
-
             localStorage.setItem('currentUser', JSON.stringify(currentUser));
             
             updateWelcomeText();
@@ -1832,11 +1811,9 @@
             
             const modal = bootstrap.Modal.getInstance(document.getElementById('welcomeModal'));
             modal.hide();
-
             // Show budget setup modal
             showBudgetSetupModal();
         }
-
         function showBudgetSetupModal() {
             const modal = new bootstrap.Modal(document.getElementById('budgetSetupModal'));
             
@@ -1867,7 +1844,6 @@
             
             modal.show();
         }
-
         function getCategoryIcon(category) {
             const icons = {
                 'food': 'utensils',
@@ -1881,7 +1857,6 @@
             };
             return icons[category] || 'ellipsis-h';
         }
-
         function saveBudgetSetup() {
             // Save budget settings
             Object.keys(categoryNames[currentLanguage]).forEach(key => {
@@ -1891,23 +1866,19 @@
                 }
             });
             localStorage.setItem('budgetSettings', JSON.stringify(budgetSettings));
-
             const modal = bootstrap.Modal.getInstance(document.getElementById('budgetSetupModal'));
             modal.hide();
-
             loadBudgetSettings();
             updateDashboard();
             
             showToast(translations[currentLanguage].budgetSaved, 'success');
         }
-
         function updateWelcomeText() {
             if (currentUser) {
                 document.getElementById('welcomeText').textContent = 
                     currentLanguage === 'ar' ? `أهلاً ${currentUser.name}` : `Welcome ${currentUser.name}`;
             }
         }
-
         function loadSettings() {
             if (currentUser) {
                 document.getElementById('settingsUserName').value = currentUser.name;
@@ -1918,20 +1889,16 @@
             document.getElementById('budgetAlert').checked = notificationSettings.budgetAlert;
             document.getElementById('debtAlert').checked = notificationSettings.debtAlert;
             document.getElementById('goalAlert').checked = notificationSettings.goalAlert;
-
             // Load budget settings
             loadBudgetSettings();
         }
-
         function loadBudgetSettings() {
             const container = document.getElementById('budgetSettingsContainer');
             container.innerHTML = '';
-
             if (Object.keys(budgetSettings).length === 0) {
                 container.innerHTML = `<p class="text-muted text-center">${translations[currentLanguage].noData}</p>`;
                 return;
             }
-
             Object.entries(categoryNames[currentLanguage]).forEach(([key, name]) => {
                 const budget = budgetSettings[key] || 0;
                 const div = document.createElement('div');
@@ -1950,13 +1917,11 @@
                 container.appendChild(div);
             });
         }
-
         function saveSettings() {
             // Save user info
             currentUser.name = document.getElementById('settingsUserName').value;
             currentUser.monthlySalary = parseInt(document.getElementById('settingsMonthlySalary').value) || 0;
             localStorage.setItem('currentUser', JSON.stringify(currentUser));
-
             // Save budget settings
             Object.keys(categoryNames[currentLanguage]).forEach(key => {
                 const input = document.getElementById(`budget-${key}`);
@@ -1965,7 +1930,6 @@
                 }
             });
             localStorage.setItem('budgetSettings', JSON.stringify(budgetSettings));
-
             // Save notification settings
             notificationSettings = {
                 budgetAlert: document.getElementById('budgetAlert').checked,
@@ -1973,31 +1937,25 @@
                 goalAlert: document.getElementById('goalAlert').checked
             };
             localStorage.setItem('notificationSettings', JSON.stringify(notificationSettings));
-
             updateWelcomeText();
             updateDashboard();
             showToast(translations[currentLanguage].settingsSaved, 'success');
         }
-
         function showPage(pageId) {
             // Hide all pages
             document.querySelectorAll('.page').forEach(page => {
                 page.classList.remove('active');
             });
-
             // Show selected page
             document.getElementById(pageId).classList.add('active');
-
             // Update mobile nav
             document.querySelectorAll('.mobile-nav-item').forEach(item => {
                 item.classList.remove('active');
             });
-
             // Update desktop nav
             document.querySelectorAll('.nav-item').forEach(item => {
                 item.style.color = '';
             });
-
             // Update charts and data based on page
             switch(pageId) {
                 case 'dashboard':
@@ -2012,45 +1970,39 @@
                 case 'goals':
                     updateGoalsPage();
                     break;
+                case 'expenses':
+                    updateExpensesPage();
+                    break;
                 case 'monthly-summary':
                     updateMonthlySummary();
                     break;
             }
         }
-
         function selectCategory(category) {
             // Remove previous selection
             document.querySelectorAll('.category-icon').forEach(icon => {
                 icon.classList.remove('selected');
             });
-
             // Add selection to clicked category
             document.querySelector(`[data-category="${category}"]`).classList.add('selected');
             selectedCategory = category;
         }
-
         function toggleDebtFields() {
             const type = document.getElementById('transactionType').value;
             const debtFields = document.getElementById('debtFields');
             const paidAmountField = document.getElementById('paidAmountField');
-
             if (type === 'expense') {
                 debtFields.style.display = 'none';
             } else {
                 debtFields.style.display = 'block';
-                if (type === 'debt-owed-to-you') {
-                    paidAmountField.style.display = 'block';
-                } else {
-                    paidAmountField.style.display = 'none';
-                }
+                // Show paid amount field for both debt types
+                paidAmountField.style.display = 'block';
             }
         }
-
         function setDefaultDate() {
             const today = new Date().toISOString().split('T')[0];
             document.getElementById('transactionDate').value = today;
         }
-
         function saveTransaction() {
             const amount = parseFloat(document.getElementById('expenseAmount').value);
             const description = document.getElementById('expenseDescription').value.trim();
@@ -2058,7 +2010,6 @@
             const date = document.getElementById('transactionDate').value;
             const isRecurring = document.getElementById('isRecurring').checked;
             const recurringType = document.getElementById('recurringType').value;
-
             if (!amount || amount <= 0) {
                 Swal.fire({
                     icon: 'error',
@@ -2069,7 +2020,6 @@
                 });
                 return;
             }
-
             if (type === 'expense' && !selectedCategory) {
                 Swal.fire({
                     icon: 'error',
@@ -2080,7 +2030,6 @@
                 });
                 return;
             }
-
             const transaction = {
                 id: Date.now(),
                 amount: amount,
@@ -2092,13 +2041,10 @@
                 recurringType: recurringType,
                 timestamp: new Date().toISOString()
             };
-
             if (type === 'debt-you-owe' || type === 'debt-owed-to-you') {
                 const personName = document.getElementById('debtPersonName').value.trim();
                 const dueDate = document.getElementById('debtDueDate').value;
-                const paidAmount = type === 'debt-owed-to-you' ? 
-                    parseFloat(document.getElementById('paidAmount').value) || 0 : 0;
-
+                const paidAmount = parseFloat(document.getElementById('paidAmount').value) || 0;
                 if (!personName) {
                     Swal.fire({
                         icon: 'error',
@@ -2109,7 +2055,6 @@
                     });
                     return;
                 }
-
                 const debt = {
                     id: Date.now(),
                     personName: personName,
@@ -2121,14 +2066,12 @@
                     date: date,
                     timestamp: new Date().toISOString()
                 };
-
                 debts.push(debt);
                 localStorage.setItem('debts', JSON.stringify(debts));
             } else {
                 transactions.push(transaction);
                 localStorage.setItem('transactions', JSON.stringify(transactions));
             }
-
             // Reset form
             document.getElementById('expenseAmount').value = '';
             document.getElementById('expenseDescription').value = '';
@@ -2144,23 +2087,19 @@
             });
             selectedCategory = null;
             setDefaultDate();
-
             updateDashboard();
             updateAllPages();
             showToast(translations[currentLanguage].transactionSaved, 'success');
         }
-
         function updateDashboard() {
             updateStats();
             updatePieChart();
             updateGoalsProgress();
             updateAlerts();
         }
-
         function updateStats() {
             const currentMonth = new Date().getMonth();
             const currentYear = new Date().getFullYear();
-
             // Calculate total expenses for current month
             const monthlyExpenses = transactions.filter(t => {
                 const tDate = new Date(t.date);
@@ -2168,24 +2107,33 @@
                        tDate.getMonth() === currentMonth && 
                        tDate.getFullYear() === currentYear;
             });
-
             const totalExpenses = monthlyExpenses.reduce((sum, t) => sum + t.amount, 0);
             document.getElementById('totalExpenses').textContent = totalExpenses.toLocaleString();
-
-            // Calculate net debts
+            
+            // Calculate debts you owe
             const debtsYouOwe = debts.filter(d => d.type === 'you-owe')
                 .reduce((sum, d) => sum + (d.totalAmount - d.paidAmount), 0);
+            document.getElementById('debtsYouOwe').textContent = debtsYouOwe.toLocaleString();
+            
+            // Calculate debts owed to you
             const debtsOwedToYou = debts.filter(d => d.type === 'owed-to-you')
                 .reduce((sum, d) => sum + (d.totalAmount - d.paidAmount), 0);
-            const netDebts = debtsOwedToYou - debtsYouOwe;
-            document.getElementById('netDebts').textContent = netDebts.toLocaleString();
-
-            // Calculate remaining budget
-            const totalBudget = Object.values(budgetSettings).reduce((sum, b) => sum + b, 0);
-            const remainingBudget = totalBudget - totalExpenses;
+            document.getElementById('debtsOwedToYou').textContent = debtsOwedToYou.toLocaleString();
+            
+            // Calculate remaining budget based on monthly salary
+            const monthlySalary = currentUser ? currentUser.monthlySalary || 0 : 0;
+            const remainingBudget = monthlySalary - totalExpenses;
             document.getElementById('remainingBudget').textContent = remainingBudget.toLocaleString();
+            
+            // Show/hide budget exceeded card
+            const budgetExceededRow = document.getElementById('budgetExceededRow');
+            if (remainingBudget < 0) {
+                budgetExceededRow.style.display = 'flex';
+                document.getElementById('exceededAmount').textContent = Math.abs(remainingBudget).toLocaleString();
+            } else {
+                budgetExceededRow.style.display = 'none';
+            }
         }
-
         function initializeCharts() {
             // Initialize pie chart
             const pieCtx = document.getElementById('expensePieChart').getContext('2d');
@@ -2223,7 +2171,6 @@
                     }
                 }
             });
-
             // Initialize analysis chart
             const analysisCtx = document.getElementById('analysisChart').getContext('2d');
             analysisChart = new Chart(analysisCtx, {
@@ -2270,18 +2217,15 @@
                 }
             });
         }
-
         function updatePieChart() {
             const currentMonth = new Date().getMonth();
             const currentYear = new Date().getFullYear();
-
             const monthlyExpenses = transactions.filter(t => {
                 const tDate = new Date(t.date);
                 return t.type === 'expense' && 
                        tDate.getMonth() === currentMonth && 
                        tDate.getFullYear() === currentYear;
             });
-
             const categoryTotals = {};
             monthlyExpenses.forEach(t => {
                 if (!categoryTotals[t.category]) {
@@ -2289,24 +2233,19 @@
                 }
                 categoryTotals[t.category] += t.amount;
             });
-
             const labels = Object.keys(categoryTotals).map(cat => categoryNames[currentLanguage][cat]);
             const data = Object.values(categoryTotals);
-
             pieChart.data.labels = labels;
             pieChart.data.datasets[0].data = data;
             pieChart.update();
         }
-
         function updateGoalsProgress() {
             const container = document.getElementById('goalsProgress');
             const activeGoals = goals.filter(g => g.status !== 'completed');
-
             if (activeGoals.length === 0) {
                 container.innerHTML = `<p class="text-muted text-center">${translations[currentLanguage].noActiveGoals}</p>`;
                 return;
             }
-
             container.innerHTML = '';
             activeGoals.forEach(goal => {
                 const progress = (goal.currentAmount / goal.targetAmount) * 100;
@@ -2326,11 +2265,9 @@
                 container.appendChild(div);
             });
         }
-
         function updateAlerts() {
             const container = document.getElementById('alertsContainer');
             const alerts = [];
-
             // Check for budget alerts
             const currentMonth = new Date().getMonth();
             const currentYear = new Date().getFullYear();
@@ -2340,7 +2277,16 @@
                        tDate.getMonth() === currentMonth && 
                        tDate.getFullYear() === currentYear;
             });
-
+            // Check if monthly salary is exceeded
+            const monthlySalary = currentUser ? currentUser.monthlySalary || 0 : 0;
+            if (monthlySalary > 0 && monthlyExpenses.reduce((sum, t) => sum + t.amount, 0) > monthlySalary) {
+                alerts.push({
+                    type: 'budget',
+                    message: `${translations[currentLanguage].youHaveExceededBudget} ${monthlySalary.toLocaleString()} ${translations[currentLanguage].currency}`,
+                    icon: 'fa-exclamation-triangle'
+                });
+            }
+            
             Object.entries(budgetSettings).forEach(([category, budget]) => {
                 const categoryExpenses = monthlyExpenses
                     .filter(t => t.category === category)
@@ -2354,7 +2300,6 @@
                     });
                 }
             });
-
             // Check for debt alerts
             const today = new Date();
             debts.forEach(debt => {
@@ -2371,7 +2316,6 @@
                     }
                 }
             });
-
             // Display alerts
             if (alerts.length === 0) {
                 container.innerHTML = `<p class="text-muted text-center">${translations[currentLanguage].noAlerts}</p>`;
@@ -2388,16 +2332,13 @@
                 });
             }
         }
-
         function updateAnalysisPage() {
             switchAnalysisTab('monthly');
         }
-
         function switchAnalysisTab(tab) {
             // Update tab styles
             document.querySelectorAll('.custom-tab').forEach(t => t.classList.remove('active'));
             event.target.classList.add('active');
-
             // Update chart based on tab
             switch(tab) {
                 case 'monthly':
@@ -2411,37 +2352,30 @@
                     break;
             }
         }
-
         function updateMonthlyAnalysis() {
             const currentYear = new Date().getFullYear();
             const monthlyData = new Array(12).fill(0);
-
             transactions.filter(t => t.type === 'expense').forEach(t => {
                 const tDate = new Date(t.date);
                 if (tDate.getFullYear() === currentYear) {
                     monthlyData[tDate.getMonth()] += t.amount;
                 }
             });
-
             const labels = currentLanguage === 'ar' ? 
                 ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'] :
                 ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
-
             analysisChart.data.labels = labels;
             analysisChart.data.datasets[0].data = monthlyData;
             analysisChart.update();
-
             updateAnalysisTable('monthly');
             updateSuggestions();
         }
-
         function updateWeeklyAnalysis() {
             const today = new Date();
             const weeklyData = new Array(7).fill(0);
             const labels = currentLanguage === 'ar' ? 
                 ['الأحد', 'الإثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة', 'السبت'] :
                 ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
-
             transactions.filter(t => t.type === 'expense').forEach(t => {
                 const tDate = new Date(t.date);
                 const daysDiff = Math.floor((today - tDate) / (1000 * 60 * 60 * 24));
@@ -2450,20 +2384,16 @@
                     weeklyData[6 - daysDiff] += t.amount;
                 }
             });
-
             analysisChart.data.labels = labels;
             analysisChart.data.datasets[0].data = weeklyData;
             analysisChart.update();
-
             updateAnalysisTable('weekly');
             updateSuggestions();
         }
-
         function updateCategoryAnalysis() {
             const categoryData = {};
             const currentMonth = new Date().getMonth();
             const currentYear = new Date().getFullYear();
-
             transactions.filter(t => {
                 const tDate = new Date(t.date);
                 return t.type === 'expense' && 
@@ -2475,31 +2405,24 @@
                 }
                 categoryData[t.category] += t.amount;
             });
-
             const labels = Object.keys(categoryData).map(cat => categoryNames[currentLanguage][cat]);
             const data = Object.values(categoryData);
-
             analysisChart.data.labels = labels;
             analysisChart.data.datasets[0].data = data;
             analysisChart.update();
-
             updateAnalysisTable('category');
             updateSuggestions();
         }
-
         function updateAnalysisTable(type) {
             const tbody = document.getElementById('analysisTableBody');
             tbody.innerHTML = '';
-
             if (type === 'category') {
                 const currentMonth = new Date().getMonth();
                 const currentYear = new Date().getFullYear();
                 const lastMonth = currentMonth === 0 ? 11 : currentMonth - 1;
                 const lastYear = currentMonth === 0 ? currentYear - 1 : currentYear;
-
                 const thisMonthData = {};
                 const lastMonthData = {};
-
                 // Calculate this month data
                 transactions.filter(t => {
                     const tDate = new Date(t.date);
@@ -2510,7 +2433,6 @@
                     if (!thisMonthData[t.category]) thisMonthData[t.category] = 0;
                     thisMonthData[t.category] += t.amount;
                 });
-
                 // Calculate last month data
                 transactions.filter(t => {
                     const tDate = new Date(t.date);
@@ -2521,12 +2443,10 @@
                     if (!lastMonthData[t.category]) lastMonthData[t.category] = 0;
                     lastMonthData[t.category] += t.amount;
                 });
-
                 Object.keys(categoryNames[currentLanguage]).forEach(category => {
                     const thisMonth = thisMonthData[category] || 0;
                     const lastMonth = lastMonthData[category] || 0;
                     const change = lastMonth > 0 ? ((thisMonth - lastMonth) / lastMonth) * 100 : 0;
-
                     const row = document.createElement('tr');
                     row.innerHTML = `
                         <td>${categoryNames[currentLanguage][category]}</td>
@@ -2543,11 +2463,9 @@
                 tbody.innerHTML = `<tr><td colspan="3" class="text-center text-muted">${translations[currentLanguage].noData}</td></tr>`;
             }
         }
-
         function updateSuggestions() {
             const container = document.getElementById('suggestionsContainer');
             const suggestions = [];
-
             const currentMonth = new Date().getMonth();
             const currentYear = new Date().getFullYear();
             const monthlyExpenses = transactions.filter(t => {
@@ -2556,13 +2474,11 @@
                        tDate.getMonth() === currentMonth && 
                        tDate.getFullYear() === currentYear;
             });
-
             // Analyze spending patterns
             Object.entries(budgetSettings).forEach(([category, budget]) => {
                 const spent = monthlyExpenses
                     .filter(t => t.category === category)
                     .reduce((sum, t) => sum + t.amount, 0);
-
                 if (spent > budget) {
                     const overspend = spent - budget;
                     suggestions.push(`${translations[currentLanguage].youHaveExceededBudget} ${categoryNames[currentLanguage][category]} ${translations[currentLanguage].byAmount} ${overspend.toLocaleString()} ${translations[currentLanguage].currency}`);
@@ -2571,7 +2487,6 @@
                     suggestions.push(`${translations[currentLanguage].reduceExpenseBy} ${categoryNames[currentLanguage][category]} 10% ${translations[currentLanguage].toSave} ${potentialSave.toLocaleString()} ${translations[currentLanguage].currency}`);
                 }
             });
-
             if (suggestions.length === 0) {
                 container.innerHTML = `<p class="text-muted text-center">${translations[currentLanguage].excellentPerformance}</p>`;
             } else {
@@ -2584,27 +2499,22 @@
                 });
             }
         }
-
         function updateDebtsPage() {
             updateDebtsYouOwe();
             updateDebtsOwedToYou();
             updateDebtAlerts();
         }
-
         function updateDebtsYouOwe() {
             const container = document.getElementById('debtsYouOweContainer');
             const debtsYouOwe = debts.filter(d => d.type === 'you-owe');
-
             if (debtsYouOwe.length === 0) {
                 container.innerHTML = `<p class="text-muted text-center">${translations[currentLanguage].noDebtsYouOwe}</p>`;
                 return;
             }
-
             container.innerHTML = '';
             debtsYouOwe.forEach(debt => {
                 const remaining = debt.totalAmount - debt.paidAmount;
                 const progress = (debt.paidAmount / debt.totalAmount) * 100;
-
                 const div = document.createElement('div');
                 div.className = 'debt-item you-owe';
                 div.innerHTML = `
@@ -2631,21 +2541,17 @@
                 container.appendChild(div);
             });
         }
-
         function updateDebtsOwedToYou() {
             const container = document.getElementById('debtsOwedToYouContainer');
             const debtsOwedToYou = debts.filter(d => d.type === 'owed-to-you');
-
             if (debtsOwedToYou.length === 0) {
                 container.innerHTML = `<p class="text-muted text-center">${translations[currentLanguage].noDebtsOwedToYou}</p>`;
                 return;
             }
-
             container.innerHTML = '';
             debtsOwedToYou.forEach(debt => {
                 const remaining = debt.totalAmount - debt.paidAmount;
                 const progress = (debt.paidAmount / debt.totalAmount) * 100;
-
                 const div = document.createElement('div');
                 div.className = 'debt-item owed-to-you';
                 div.innerHTML = `
@@ -2672,12 +2578,10 @@
                 container.appendChild(div);
             });
         }
-
         function updateDebtAlerts() {
             const container = document.getElementById('debtAlertsContainer');
             const alerts = [];
             const today = new Date();
-
             debts.forEach(debt => {
                 if (debt.dueDate) {
                     const dueDate = new Date(debt.dueDate);
@@ -2691,7 +2595,6 @@
                     }
                 }
             });
-
             if (alerts.length === 0) {
                 container.innerHTML = `<p class="text-muted text-center">${translations[currentLanguage].noDebtAlerts}</p>`;
             } else {
@@ -2704,11 +2607,9 @@
                 });
             }
         }
-
         function editDebt(debtId) {
             const debt = debts.find(d => d.id === debtId);
             if (!debt) return;
-
             // Populate edit form
             document.getElementById('editDebtId').value = debt.id;
             document.getElementById('editDebtPersonName').value = debt.personName;
@@ -2716,45 +2617,33 @@
             document.getElementById('editDebtPaidAmount').value = debt.paidAmount;
             document.getElementById('editDebtDueDate').value = debt.dueDate;
             document.getElementById('editDebtDescription').value = debt.description;
-
             // Show/hide paid amount field based on debt type
             const paidAmountField = document.getElementById('editDebtPaidAmountField');
-            if (debt.type === 'owed-to-you') {
-                paidAmountField.style.display = 'block';
-            } else {
-                paidAmountField.style.display = 'none';
-            }
-
+            paidAmountField.style.display = 'block';
             // Show modal
             const modal = new bootstrap.Modal(document.getElementById('editDebtModal'));
             modal.show();
         }
-
         function saveEditedDebt() {
             const debtId = parseInt(document.getElementById('editDebtId').value);
             const debt = debts.find(d => d.id === debtId);
             if (!debt) return;
-
             // Update debt data
             debt.personName = document.getElementById('editDebtPersonName').value.trim();
             debt.totalAmount = parseFloat(document.getElementById('editDebtTotalAmount').value);
             debt.paidAmount = parseFloat(document.getElementById('editDebtPaidAmount').value) || 0;
             debt.dueDate = document.getElementById('editDebtDueDate').value;
             debt.description = document.getElementById('editDebtDescription').value.trim();
-
             // Save to localStorage
             localStorage.setItem('debts', JSON.stringify(debts));
-
             // Close modal
             const modal = bootstrap.Modal.getInstance(document.getElementById('editDebtModal'));
             modal.hide();
-
             // Update UI
             updateDebtsPage();
             updateDashboard();
             showToast(translations[currentLanguage].debtUpdated, 'success');
         }
-
         function deleteDebt(debtId) {
             Swal.fire({
                 title: translations[currentLanguage].areYouSure,
@@ -2770,7 +2659,6 @@
                     // Remove debt from array
                     debts = debts.filter(d => d.id !== debtId);
                     localStorage.setItem('debts', JSON.stringify(debts));
-
                     // Update UI
                     updateDebtsPage();
                     updateDashboard();
@@ -2778,26 +2666,21 @@
                 }
             });
         }
-
         function updateGoalsPage() {
             updateActiveGoals();
             updateCompletedGoals();
         }
-
         function updateActiveGoals() {
             const container = document.getElementById('activeGoalsContainer');
             const activeGoals = goals.filter(g => g.status !== 'completed');
-
             if (activeGoals.length === 0) {
                 container.innerHTML = `<p class="text-muted text-center">${translations[currentLanguage].noActiveGoals}</p>`;
                 return;
             }
-
             container.innerHTML = '';
             activeGoals.forEach(goal => {
                 const progress = (goal.currentAmount / goal.targetAmount) * 100;
                 const daysLeft = Math.ceil((new Date(goal.endDate) - new Date()) / (1000 * 60 * 60 * 24));
-
                 const div = document.createElement('div');
                 div.className = 'goal-item';
                 div.innerHTML = `
@@ -2828,16 +2711,13 @@
                 container.appendChild(div);
             });
         }
-
         function updateCompletedGoals() {
             const container = document.getElementById('completedGoalsContainer');
             const completedGoals = goals.filter(g => g.status === 'completed');
-
             if (completedGoals.length === 0) {
                 container.innerHTML = `<p class="text-muted text-center">${translations[currentLanguage].noCompletedGoals}</p>`;
                 return;
             }
-
             container.innerHTML = '';
             completedGoals.forEach(goal => {
                 const div = document.createElement('div');
@@ -2858,18 +2738,15 @@
                 container.appendChild(div);
             });
         }
-
         function showNewGoalModal() {
             const modal = new bootstrap.Modal(document.getElementById('newGoalModal'));
             modal.show();
         }
-
         function createNewGoal() {
             const name = document.getElementById('goalName').value.trim();
             const targetAmount = parseFloat(document.getElementById('goalTargetAmount').value);
             const currentAmount = parseFloat(document.getElementById('goalCurrentAmount').value) || 0;
             const endDate = document.getElementById('goalEndDate').value;
-
             if (!name || !targetAmount || !endDate) {
                 Swal.fire({
                     icon: 'error',
@@ -2880,7 +2757,6 @@
                 });
                 return;
             }
-
             const goal = {
                 id: Date.now(),
                 name: name,
@@ -2891,51 +2767,41 @@
                 createdDate: new Date().toISOString(),
                 completedDate: currentAmount >= targetAmount ? new Date().toISOString() : null
             };
-
             goals.push(goal);
             localStorage.setItem('goals', JSON.stringify(goals));
-
             // Reset form
             document.getElementById('goalName').value = '';
             document.getElementById('goalTargetAmount').value = '';
             document.getElementById('goalCurrentAmount').value = '0';
             document.getElementById('goalEndDate').value = '';
-
             const modal = bootstrap.Modal.getInstance(document.getElementById('newGoalModal'));
             modal.hide();
-
             updateGoalsPage();
             updateDashboard();
             showToast(translations[currentLanguage].goalCreated, 'success');
         }
-
         function editGoal(goalId) {
             const goal = goals.find(g => g.id === goalId);
             if (!goal) return;
-
             // Populate edit form
             document.getElementById('editGoalId').value = goal.id;
             document.getElementById('editGoalName').value = goal.name;
             document.getElementById('editGoalTargetAmount').value = goal.targetAmount;
             document.getElementById('editGoalCurrentAmount').value = goal.currentAmount;
             document.getElementById('editGoalEndDate').value = goal.endDate;
-
             // Show modal
             const modal = new bootstrap.Modal(document.getElementById('editGoalModal'));
             modal.show();
         }
-
         function saveEditedGoal() {
             const goalId = parseInt(document.getElementById('editGoalId').value);
             const goal = goals.find(g => g.id === goalId);
             if (!goal) return;
-
             // Update goal data
             goal.name = document.getElementById('editGoalName').value.trim();
             goal.targetAmount = parseFloat(document.getElementById('editGoalTargetAmount').value);
             goal.currentAmount = parseFloat(document.getElementById('editGoalCurrentAmount').value);
             goal.endDate = document.getElementById('editGoalEndDate').value;
-
             // Check if goal is completed
             if (goal.currentAmount >= goal.targetAmount && goal.status !== 'completed') {
                 goal.status = 'completed';
@@ -2944,20 +2810,16 @@
                 goal.status = 'active';
                 goal.completedDate = null;
             }
-
             // Save to localStorage
             localStorage.setItem('goals', JSON.stringify(goals));
-
             // Close modal
             const modal = bootstrap.Modal.getInstance(document.getElementById('editGoalModal'));
             modal.hide();
-
             // Update UI
             updateGoalsPage();
             updateDashboard();
             showToast(translations[currentLanguage].goalUpdated, 'success');
         }
-
         function deleteGoal(goalId) {
             Swal.fire({
                 title: translations[currentLanguage].areYouSure,
@@ -2973,7 +2835,6 @@
                     // Remove goal from array
                     goals = goals.filter(g => g.id !== goalId);
                     localStorage.setItem('goals', JSON.stringify(goals));
-
                     // Update UI
                     updateGoalsPage();
                     updateDashboard();
@@ -2981,7 +2842,6 @@
                 }
             });
         }
-
         function updateGoalAmount(goalId) {
             Swal.fire({
                 title: translations[currentLanguage].addAmountToGoal,
@@ -3015,7 +2875,6 @@
                 }
             });
         }
-
         function updateMonthlySummary() {
             const container = document.getElementById('monthlySummaryContent');
             const lastMonth = new Date();
@@ -3027,7 +2886,6 @@
                        tDate.getMonth() === lastMonth.getMonth() && 
                        tDate.getFullYear() === lastMonth.getFullYear();
             });
-
             const totalExpenses = monthExpenses.reduce((sum, t) => sum + t.amount, 0);
             
             // Group by category
@@ -3036,7 +2894,6 @@
                 if (!categoryTotals[t.category]) categoryTotals[t.category] = 0;
                 categoryTotals[t.category] += t.amount;
             });
-
             let html = `
                 <div class="custom-card">
                     <h5 class="mb-3">${translations[currentLanguage].monthlySummary} ${lastMonth.toLocaleDateString(currentLanguage === 'ar' ? 'ar-EG' : 'en-US', { month: 'long', year: 'numeric' })}</h5>
@@ -3061,7 +2918,6 @@
                             </thead>
                             <tbody>
             `;
-
             Object.entries(categoryTotals).forEach(([category, amount]) => {
                 const percentage = totalExpenses > 0 ? (amount / totalExpenses * 100).toFixed(1) : 0;
                 html += `
@@ -3072,17 +2928,115 @@
                     </tr>
                 `;
             });
-
             html += `
                             </tbody>
                         </table>
                     </div>
                 </div>
             `;
-
             container.innerHTML = html;
         }
-
+        function updateExpensesPage() {
+            const container = document.getElementById('expensesList');
+            const currentMonth = new Date().getMonth();
+            const currentYear = new Date().getFullYear();
+            
+            const monthlyExpenses = transactions.filter(t => {
+                const tDate = new Date(t.date);
+                return t.type === 'expense' && 
+                       tDate.getMonth() === currentMonth && 
+                       tDate.getFullYear() === currentYear;
+            });
+            
+            if (monthlyExpenses.length === 0) {
+                container.innerHTML = `<p class="text-muted text-center">${translations[currentLanguage].noExpenses}</p>`;
+                return;
+            }
+            
+            container.innerHTML = '';
+            monthlyExpenses.forEach(expense => {
+                const div = document.createElement('div');
+                div.className = 'expense-item';
+                div.innerHTML = `
+                    <div class="expense-actions">
+                        <button class="btn-edit" onclick="editExpense(${expense.id})">
+                            <i class="fas fa-edit"></i>
+                        </button>
+                        <button class="btn-delete" onclick="deleteExpense(${expense.id})">
+                            <i class="fas fa-trash"></i>
+                        </button>
+                    </div>
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                        <h6>${categoryNames[currentLanguage][expense.category]}</h6>
+                        <span class="badge bg-danger">${expense.amount.toLocaleString()} ${translations[currentLanguage].currency}</span>
+                    </div>
+                    <p class="mb-2 text-muted">${expense.description}</p>
+                    <small class="text-muted">${new Date(expense.date).toLocaleDateString(currentLanguage === 'ar' ? 'ar-EG' : 'en-US')}</small>
+                `;
+                container.appendChild(div);
+            });
+        }
+        function editExpense(expenseId) {
+            const expense = transactions.find(t => t.id === expenseId);
+            if (!expense) return;
+            
+            // Populate edit form
+            document.getElementById('editExpenseId').value = expense.id;
+            document.getElementById('editExpenseAmount').value = expense.amount;
+            document.getElementById('editExpenseCategory').value = expense.category;
+            document.getElementById('editExpenseDescription').value = expense.description;
+            document.getElementById('editExpenseDate').value = expense.date;
+            
+            // Show modal
+            const modal = new bootstrap.Modal(document.getElementById('editExpenseModal'));
+            modal.show();
+        }
+        function saveEditedExpense() {
+            const expenseId = parseInt(document.getElementById('editExpenseId').value);
+            const expense = transactions.find(t => t.id === expenseId);
+            if (!expense) return;
+            
+            // Update expense data
+            expense.amount = parseFloat(document.getElementById('editExpenseAmount').value);
+            expense.category = document.getElementById('editExpenseCategory').value;
+            expense.description = document.getElementById('editExpenseDescription').value.trim();
+            expense.date = document.getElementById('editExpenseDate').value;
+            
+            // Save to localStorage
+            localStorage.setItem('transactions', JSON.stringify(transactions));
+            
+            // Close modal
+            const modal = bootstrap.Modal.getInstance(document.getElementById('editExpenseModal'));
+            modal.hide();
+            
+            // Update UI
+            updateExpensesPage();
+            updateDashboard();
+            showToast(translations[currentLanguage].expenseUpdated, 'success');
+        }
+        function deleteExpense(expenseId) {
+            Swal.fire({
+                title: translations[currentLanguage].areYouSure,
+                text: translations[currentLanguage].deleteExpenseWarning,
+                icon: 'warning',
+                showCancelButton: true,
+                confirmButtonColor: '#e74c3c',
+                cancelButtonColor: '#6c757d',
+                confirmButtonText: translations[currentLanguage].yesDelete,
+                cancelButtonText: translations[currentLanguage].cancel
+            }).then((result) => {
+                if (result.isConfirmed) {
+                    // Remove expense from array
+                    transactions = transactions.filter(t => t.id !== expenseId);
+                    localStorage.setItem('transactions', JSON.stringify(transactions));
+                    
+                    // Update UI
+                    updateExpensesPage();
+                    updateDashboard();
+                    showToast(translations[currentLanguage].expenseDeleted, 'success');
+                }
+            });
+        }
         function setupVoiceRecognition() {
             if ('webkitSpeechRecognition' in window || 'SpeechRecognition' in window) {
                 const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
@@ -3090,13 +3044,11 @@
                 recognition.lang = currentLanguage === 'ar' ? 'ar-SA' : 'en-US';
                 recognition.continuous = false;
                 recognition.interimResults = false;
-
                 recognition.onresult = function(event) {
                     const transcript = event.results[0][0].transcript;
                     document.getElementById('expenseAmount').value = extractAmountFromSpeech(transcript);
                     stopVoiceRecording();
                 };
-
                 recognition.onerror = function(event) {
                     console.error('Speech recognition error:', event.error);
                     stopVoiceRecording();
@@ -3104,20 +3056,17 @@
                 };
             }
         }
-
         function toggleVoiceRecording() {
             if (!recognition) {
                 showToast(translations[currentLanguage].voiceNotSupported, 'warning');
                 return;
             }
-
             if (isRecording) {
                 stopVoiceRecording();
             } else {
                 startVoiceRecording();
             }
         }
-
         function startVoiceRecording() {
             isRecording = true;
             const voiceBtn = document.getElementById('voiceBtn');
@@ -3125,7 +3074,6 @@
             voiceBtn.innerHTML = '<i class="fas fa-stop"></i>';
             recognition.start();
         }
-
         function stopVoiceRecording() {
             isRecording = false;
             const voiceBtn = document.getElementById('voiceBtn');
@@ -3135,7 +3083,6 @@
                 recognition.stop();
             }
         }
-
         function extractAmountFromSpeech(transcript) {
             // Simple amount extraction from speech
             const numbers = currentLanguage === 'ar' ? {
@@ -3147,7 +3094,6 @@
                 'six': 6, 'seven': 7, 'eight': 8, 'nine': 9, 'ten': 10,
                 'hundred': 100, 'thousand': 1000, 'five hundred': 500
             };
-
             // Look for numbers in the transcript
             let amount = 0;
             Object.entries(numbers).forEach(([word, value]) => {
@@ -3155,16 +3101,13 @@
                     amount = value;
                 }
             });
-
             // Also try to extract direct numbers
             const matches = transcript.match(/\d+/);
             if (matches) {
                 amount = parseInt(matches[0]);
             }
-
             return amount || 0;
         }
-
         function exportData() {
             const data = {
                 user: currentUser,
@@ -3174,12 +3117,9 @@
                 budgetSettings: budgetSettings,
                 exportDate: new Date().toISOString()
             };
-
             const dataStr = JSON.stringify(data, null, 2);
             const dataUri = 'data:application/json;charset=utf-8,'+ encodeURIComponent(dataStr);
-
             const exportFileDefaultName = `expense-data-${new Date().toISOString().split('T')[0]}.json`;
-
             const linkElement = document.createElement('a');
             linkElement.setAttribute('href', dataUri);
             linkElement.setAttribute('download', exportFileDefaultName);
@@ -3187,7 +3127,6 @@
             
             showToast(translations[currentLanguage].dataExported, 'success');
         }
-
         function clearAllData() {
             Swal.fire({
                 title: translations[currentLanguage].areYouSure,
@@ -3205,12 +3144,10 @@
                 }
             });
         }
-
         function showToast(message, type = 'success') {
             // Remove existing toasts
             const existingToasts = document.querySelectorAll('.toast-container');
             existingToasts.forEach(toast => toast.remove());
-
             const toastContainer = document.createElement('div');
             toastContainer.className = 'toast-container';
             
@@ -3239,21 +3176,19 @@
                 }, 300);
             }, 3000);
         }
-
         function updateAllPages() {
             // Update all pages when data changes
             updateDashboard();
             updateAnalysisPage();
             updateDebtsPage();
             updateGoalsPage();
+            updateExpensesPage();
         }
-
         // Handle recurring checkbox
         document.getElementById('isRecurring').addEventListener('change', function() {
             const recurringType = document.getElementById('recurringType');
             recurringType.style.display = this.checked ? 'block' : 'none';
         });
-
         // Initialize date input with today's date
         document.addEventListener('DOMContentLoaded', function() {
             const today = new Date().toISOString().split('T')[0];
